@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhishGuard AI – AI Phishing Detector</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">PhishGuard AI</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">AI-Powered Phishing Detector</h1>
+            <p class="hero-subtitle">Scan any URL in seconds using advanced cyber‑AI technology.</p>
+
+            <!-- Search Box -->
+            <div class="search-box">
+                <input id="urlInput" type="text" placeholder="Enter website URL...">
+                <button onclick="startScan()">Scan</button>
+            </div>
+
+            <!-- Loader -->
+            <div class="loading-dots" id="loadingDots" style="display:none;">
+                <span></span><span></span><span></span>
+            </div>
+
+            <div id="result-box"></div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+        <h2 class="section-title">Why Choose PhishGuard AI?</h2>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🔍 Real-Time Detection</h3>
+                <p>Our AI scans every URL instantly using deep‑analysis models.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🛡 Advanced Protection</h3>
+                <p>Prevents malicious websites from stealing your data.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚡ Lightning Fast</h3>
+                <p>Get accurate risk results within 2–3 seconds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works" id="how">
+        <h2 class="section-title">How It Works</h2>
+
+        <div class="steps">
+            <div class="step">
+                <h3>1. Enter URL</h3>
+                <p>Type or paste any website link into the scanner.</p>
+            </div>
+
+            <div class="step">
+                <h3>2. AI Analysis</h3>
+                <p>Artificial Intelligence checks 50+ security signals.</p>
+            </div>
+
+            <div class="step">
+                <h3>3. Instant Result</h3>
+                <p>Get “Safe”, “Risky” or “Phishing” within seconds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 PhishGuard AI | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
